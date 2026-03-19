@@ -39,6 +39,6 @@ non-fatal cache-submission warnings in ephemeral environments.
 
 ## Registry Layout
 
-- `ports/orderflow-c/0.1.1/*`: versioned port files.
+- `ports/orderflow-c/*`: current port files.
 - `versions/baseline.json`: default baseline mapping.
-- `versions/o-/orderflow-c.json`: version index.
+- `versions/o-/orderflow-c.json`: version index via `git-tree` entries.
