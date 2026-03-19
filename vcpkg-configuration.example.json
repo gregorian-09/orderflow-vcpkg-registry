@@ -1,0 +1,16 @@
+{
+  "default-registry": {
+    "kind": "builtin",
+    "baseline": "<replace-with-your-vcpkg-commit>"
+  },
+  "registries": [
+    {
+      "kind": "git",
+      "repository": "https://github.com/gregorian-09/orderflow-vcpkg-registry.git",
+      "baseline": "<registry-commit-sha>",
+      "packages": [
+        "orderflow-c"
+      ]
+    }
+  ]
+}
