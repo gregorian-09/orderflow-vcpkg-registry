@@ -151,6 +151,5 @@ Libs: -L\${libdir} -lof_ffi_c\n\
 Cflags: -I\${includedir}\n")
 vcpkg_fixup_pkgconfig()
 
-vcpkg_copy_pdbs()
 file(INSTALL "${CURRENT_PORT_DIR}/usage" DESTINATION "${CURRENT_PACKAGES_DIR}/share/${PORT}")
 vcpkg_install_copyright(FILE_LIST "${CURRENT_PORT_DIR}/copyright")
