@@ -1,8 +1,8 @@
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
     REPO gregorian-09/orderflow
-    REF v0.3.0
-    SHA512 57bc4c60de4b08d45603ebad10b88605d99490ad290d66953fbdc09cd185ee3c578f770c0e70cb1b4a6f3db7bc49d1b59dbf615642c3a2e53d29d27ae818ed9e
+    REF v0.4.0
+    SHA512 63102141a021979d6aac92e25d71b7e23fd6795e6b4f6219836b33880659087d8d05a5e90f68cf6881c0189f6d51932edb5696530a73a277c4c6363f1b5fdbe8
     HEAD_REF main
 )
 
@@ -146,7 +146,7 @@ includedir=\${prefix}/include\n\
 \n\
 Name: orderflow\n\
 Description: Orderflow C ABI runtime\n\
-Version: 0.3.0\n\
+Version: 0.4.0\n\
 Libs: -L\${libdir} -lof_ffi_c\n\
 Cflags: -I\${includedir}\n")
 vcpkg_fixup_pkgconfig()
