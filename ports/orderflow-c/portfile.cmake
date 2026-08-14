@@ -1,9 +1,12 @@
-vcpkg_from_github(
+vcpkg_download_distfile(ORDERFLOW_SOURCE_ARCHIVE
+    URLS https://github.com/gregorian-09/orderflow/releases/download/v0.5.0/orderflow-local-v0.5.0.tar.gz
+    FILENAME orderflow-local-v0.5.0.tar.gz
+    SHA512 8e57ea339111746d0c0a1f23ecd4c46ba9a2416c8edacf88805f33614d8848207f98572a9d921fa468085b8287414cce8b55bc037e92529e62fcfabde88bdd50
+)
+
+vcpkg_extract_source_archive_ex(
     OUT_SOURCE_PATH SOURCE_PATH
-    REPO gregorian-09/orderflow
-    REF v0.4.0
-    SHA512 63102141a021979d6aac92e25d71b7e23fd6795e6b4f6219836b33880659087d8d05a5e90f68cf6881c0189f6d51932edb5696530a73a277c4c6363f1b5fdbe8
-    HEAD_REF main
+    ARCHIVE "${ORDERFLOW_SOURCE_ARCHIVE}"
 )
 
 set(RUSTUP_HOME "${CURRENT_BUILDTREES_DIR}/rustup-home")
@@ -146,7 +149,7 @@ includedir=\${prefix}/include\n\
 \n\
 Name: orderflow\n\
 Description: Orderflow C ABI runtime\n\
-Version: 0.4.0\n\
+Version: 0.5.0\n\
 Libs: -L\${libdir} -lof_ffi_c\n\
 Cflags: -I\${includedir}\n")
 vcpkg_fixup_pkgconfig()

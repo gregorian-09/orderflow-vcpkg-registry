@@ -5,7 +5,7 @@ packages, currently publishing:
 
 - `orderflow-c`
 
-The current baseline tracks Orderflow `v0.4.0`.
+The current baseline tracks Orderflow `v0.5.0`.
 
 The curated-registry PR in `microsoft/vcpkg` was closed due to project maturity
 requirements, so this Git registry is the supported path.
