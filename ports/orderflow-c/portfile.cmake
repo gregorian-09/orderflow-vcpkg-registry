@@ -1,7 +1,7 @@
 vcpkg_download_distfile(ORDERFLOW_SOURCE_ARCHIVE
-    URLS https://github.com/gregorian-09/orderflow/releases/download/v0.5.0/orderflow-local-v0.5.0.tar.gz
-    FILENAME orderflow-local-v0.5.0.tar.gz
-    SHA512 8e57ea339111746d0c0a1f23ecd4c46ba9a2416c8edacf88805f33614d8848207f98572a9d921fa468085b8287414cce8b55bc037e92529e62fcfabde88bdd50
+    URLS https://github.com/gregorian-09/orderflow/releases/download/v0.6.1/orderflow-local-v0.6.1.tar.gz
+    FILENAME orderflow-local-v0.6.1.tar.gz
+    SHA512 4c60efb873319c1dfce120be1a7d789639d0de2f3a786787699fc02469ed71d185fc274a25f50908af3cfec10690ff8ac7f860d9e6d56ded77597a23b6f6931d
 )
 
 vcpkg_extract_source_archive_ex(
@@ -54,7 +54,7 @@ if(NOT EXISTS "${CARGO}")
     endif()
 
     vcpkg_execute_required_process(
-        COMMAND "${RUSTUP_INIT_CMD}" -y --profile minimal --default-toolchain 1.85.0 --no-modify-path
+        COMMAND "${RUSTUP_INIT_CMD}" -y --profile minimal --default-toolchain 1.88.0 --no-modify-path
         WORKING_DIRECTORY "${CURRENT_BUILDTREES_DIR}"
         LOGNAME "rustup-init-${TARGET_TRIPLET}"
     )
@@ -149,7 +149,7 @@ includedir=\${prefix}/include\n\
 \n\
 Name: orderflow\n\
 Description: Orderflow C ABI runtime\n\
-Version: 0.5.0\n\
+Version: 0.6.1\n\
 Libs: -L\${libdir} -lof_ffi_c\n\
 Cflags: -I\${includedir}\n")
 vcpkg_fixup_pkgconfig()
